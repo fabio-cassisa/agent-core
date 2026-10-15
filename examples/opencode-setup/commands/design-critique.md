@@ -43,7 +43,7 @@ This command is for **design judgment and implementation direction**, not pre-sh
    - mention what is working, but spend most time on changes that would materially improve the result
    - if the problem is really implementation complexity rather than visual design, say so directly
    - do not invent a full redesign unless the current direction is fundamentally weak
-   - reference `carlos-core/references/design-systems/DESIGN-PRINCIPLES.md` for quality benchmarks — check shadow consistency, accent discipline, typography weight signature, and the quality tier (generic → competent → premium)
+   - reference your design-principles document (e.g. `references/DESIGN-PRINCIPLES.md` in your config directory), if you keep one, for quality benchmarks — check shadow consistency, accent discipline, typography weight signature, and the quality tier (generic → competent → premium)
 
 4. **Design bias**:
    - stronger design intent over safe/generic banner layouts

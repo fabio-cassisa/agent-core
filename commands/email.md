@@ -1,5 +1,11 @@
 ---
 description: Draft a professional email
+scope: communication
+triggers:
+  - "when drafting a professional email"
+  - "when writing to a client or teammate"
+related:
+  - email-draft (skill)
 subtask: true
 ---
 

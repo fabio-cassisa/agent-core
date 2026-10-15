@@ -63,6 +63,12 @@ Choose based on purpose:
 2. Impact it had (make it real, not generic)
 3. Brief forward-looking note (optional)
 
+#### Asset / Information Request
+1. What you need (specific files, formats, dimensions, or data)
+2. Why you need it (which deliverable it feeds)
+3. Deadline, and what it blocks if late
+4. Preferred delivery method (shared folder link, attachment, URL)
+
 ### 3. Draft the Email
 - **Subject line**: Clear, specific, actionable. Never vague ("Quick question" → "Question about API access for Project X"). Include [ACTION NEEDED] or [FYI] prefix for clarity when appropriate.
 - **Opening**: Context-appropriate. Skip hollow pleasantries. Get to the point within the first two sentences.

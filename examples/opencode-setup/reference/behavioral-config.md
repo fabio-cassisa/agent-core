@@ -33,7 +33,7 @@ At session closeout, update all four files.
 |-----------|----------------|
 | Creative/design work | Figma, Playwright, Azure DevOps |
 | Communication/delivery | Slack, Azure DevOps |
-| Memory/research | Carlos Memory MCP, Sequential Thinking |
+| Memory/research | Local memory MCP, Sequential Thinking |
 
 ## File Output Conventions
 

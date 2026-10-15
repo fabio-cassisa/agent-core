@@ -1,18 +1,15 @@
 ---
 name: research
-description: Deep research with source citations — technology evaluation, investment analysis, comparative studies. Load for research tasks or via /invest command.
+description: Deep research with source citations — technology evaluation, investment analysis, comparative studies. Load for research tasks.
 scope: communication
 triggers:
   - "when doing deep research on a topic"
   - "when evaluating technologies or investments"
-  - "when /invest command is invoked"
-related:
-  - invest (command)
 ---
 
 # Skill: Research
 
-Use this skill when the user asks to research a topic, investigate a technology, compare options, or when deep analysis is needed. Also invoked by the `/invest` command for financial research.
+Use this skill when the user asks to research a topic, investigate a technology, compare options, or when deep analysis is needed.
 
 ## Stance
 

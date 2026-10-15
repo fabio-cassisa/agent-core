@@ -1,5 +1,11 @@
 ---
 description: Summarize files, PRs, threads, or content
+scope: maintenance
+triggers:
+  - "when summarizing a file or PR"
+  - "when getting a quick overview of content"
+related:
+  - review (command)
 subtask: true
 ---
 

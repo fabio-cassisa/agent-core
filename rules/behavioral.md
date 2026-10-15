@@ -89,3 +89,34 @@ Long sessions degrade context quality. Protect against this:
 2. **Before compaction**: if context is getting large, write a short progress summary.
 3. **After fresh start**: when resuming, check recent git history, task tracker, and recently modified files before continuing.
 4. **Session handoff**: when ending a long session, write a brief handoff note with current task, blockers, next steps, and key modified files.
+
+## Secret File Guardrails
+Never read, print, or paste the contents of files that hold secrets. Values that enter the conversation are sent to the model provider and may persist in logs and history.
+
+Blocked patterns — do not open with any tool:
+- `.env`, `.env.*`, `*.env` — environment variable files
+- `credentials.json`, `service-account*.json` — cloud credentials
+- `*.pem`, `*.key`, `*.p12`, `*.pfx` — private keys and certificates
+- Any file whose name contains `secret`, `token`, or `credential`
+
+To check that a variable exists without exposing it:
+```bash
+grep -c 'VAR_NAME' path/.env
+```
+To check its shape, not its value:
+```bash
+grep 'VAR_NAME' path/.env | sed 's/=.*/=<redacted>/'
+```
+If the user asks to read such a file, decline and explain why. If a secret is pasted into the conversation, flag it and recommend rotating it.
+
+## No AI Attribution in Shipped Artifacts
+Work ships under the human author. Unless the project explicitly asks for it:
+1. Do not add AI trailers, links, or "generated with" lines to commit messages, PR descriptions, code, docs, or release notes.
+2. Disable tool-level attribution defaults in your agent's settings rather than relying on manual cleanup — new attribution channels appear between tool versions.
+3. Before creating or updating a PR, scan its description and commit messages for attribution. Some platforms snapshot the PR description into the merge commit message when auto-complete is set; clean that copy too.
+
+## File Output Conventions
+1. **Keep the home directory clean**: never write screenshots, temp files, or generated artifacts to `~/`.
+2. **Generated docs**: place them under the project's `docs/` or `.artifacts/` folder.
+3. **Browser test artifacts** (screenshots, traces, videos): a temp directory or the project's `.artifacts/`, never the repo root.
+4. **Temp files**: use the system temp directory and clean up afterwards.

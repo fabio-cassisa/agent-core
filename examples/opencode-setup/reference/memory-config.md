@@ -81,4 +81,4 @@ tsx memory/compilation/cli.ts compile
 1. Read the `Promotion Candidates` section in `learnings-log.md`.
 2. Assess whether each item is team-relevant and stable.
 3. Present recommendations to the user.
-4. For approved promotions, move to the appropriate shared file and update vector memory.
+4. For approved promotions, queue an apply plan item; apply local/private changes explicitly and route shared/repo-backed changes through the appropriate PR workflow.

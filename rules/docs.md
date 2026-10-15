@@ -44,3 +44,17 @@ After any change to agent infrastructure — code, rules, skills, agents, memory
 ## Enforcement
 
 This rule is checked at task completion. If a task is marked done without updating docs, flag the gap before closing.
+
+---
+
+## Source Precedence
+
+When sources disagree about how something should behave, do **not** blend them into a fake consensus. Resolve conflicts in this order:
+
+1. **Current reviewer feedback / live PR comments** on the exact issue
+2. **Current specs pasted directly into the conversation**
+3. **Project documentation**, checked source by source (some docs go stale — do not import them blindly)
+4. **Maintained reference data** (databases, spec tables) — useful, but verify
+5. **Agent memory, prior summaries, and model assumptions** — last
+
+Memory loses to fresher sources. If the conflict matters and the order does not settle it, surface both versions to the user and ask.

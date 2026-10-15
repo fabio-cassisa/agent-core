@@ -1,6 +1,6 @@
 # Examples: OpenCode Setup
 
-This directory shows how one team implements the universal principles from `surfaces/core/` using [OpenCode](https://github.com/sst/opencode) as their agent platform.
+This directory shows how one team implements the universal principles from `extensions/` using [OpenCode](https://github.com/sst/opencode) as their agent platform.
 
 **This is not Core** — it is one opinionated configuration. Fork and adapt for your own editor, platform, and team structure.
 
@@ -17,6 +17,6 @@ A frontend-focused skill with design sensitivity. Opinionated toward specific fr
 
 ## How to Use
 
-1. Read the **universal principles** in `surfaces/core/rules/` first
+1. Read the **universal principles** in `extensions/rules/` first
 2. Browse these examples to see how they translate into a real setup
 3. Adapt for your editor (VSCode, Cursor, Claude Code, etc.) and your team's conventions

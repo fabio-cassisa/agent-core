@@ -101,6 +101,14 @@ General strategies:
 - Task trackers → rewrite as snapshots; completed items age out
 - Roadmaps → superseded content moves to a collapsed archive section
 
+### Automated Maintenance Cadence
+The maintenance above is also detected automatically and surfaced for triage — a human never has to *remember* to look. A recurring worker job (`memory-maintenance-proposals`, ~24h) collects cheap health signals and routes them into a human-gated **propose-not-apply** inbox (the Control Tower "Memory Maintenance" surface). Split autonomy:
+
+- **Safe + idempotent** (recompile a stale wiki, refresh the drift stamp) → applied automatically. The cheap stamp refresh runs in the worker; the heavier wiki recompile runs via the `apply-safe` CLI (it exceeds the worker's lease budget), never synchronously from a request.
+- **Destructive or judgment** (compact an over-budget file, run an overdue governance audit, promote private→shared) → **surfaced only**. Approving in the inbox *queues* the work with the exact command; a human (or a later slice) runs it. Nothing rewrites a memory file, the vector KB, or opens a PR without explicit approval.
+
+Detection is zero-inference (line counts, file mtimes, audit-meta date stamps), and proposals carry a stable id + severity so re-scans are idempotent. Cadence thresholds (budgets, wiki staleness, audit intervals) live beside the proposer as documented defaults.
+
 ---
 
 ## Session State

@@ -1,5 +1,12 @@
 ---
 description: Pre-deployment checklist
+scope: release
+triggers:
+  - "before deploying or releasing"
+  - "when verifying a branch is ready to ship"
+related:
+  - review (command)
+  - git-release (skill)
 subtask: true
 ---
 
@@ -45,6 +52,12 @@ Run a pre-deployment checklist for the current project.
 - [ ] No hardcoded development values
 - [ ] API endpoints point to correct environment
 - [ ] Feature flags are configured correctly
+
+### Agent Config (if applicable)
+- [ ] No personal names or private paths in shared agent files
+- [ ] Frontmatter present on new commands/skills
+- [ ] No secrets, tokens, or API keys in committed files
+- [ ] Symlinks not accidentally committed as real files
 
 ### Documentation
 - [ ] CHANGELOG updated (if applicable)
